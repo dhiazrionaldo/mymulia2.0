@@ -490,7 +490,11 @@ export default function MuliaPortal() {
                   </p>
                   <Button className="w-full py-2 rounded-xl text-xs sm:text-sm font-semibold text-white transition-all group-hover:scale-105"
                     style={{ background: 'linear-gradient(90deg, #10b981, #059669)', boxShadow: '0 0 16px rgba(16,185,129,0.4)' }}>
-                    <Link href="http://localhost:3001/" 
+                    {/* <Link href="http://localhost:3001/" 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                      >Mulai Belajar →</Link> */}
+                    <Link href="https://mulia-web-ai.vercel.app" 
                           target="_blank" 
                           rel="noopener noreferrer"
                       >Mulai Belajar →</Link>
