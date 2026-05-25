@@ -467,9 +467,25 @@ export default function MuliaPortal() {
                 {/* MULIA AI EDUCATION CENTER */}
                 <motion.div
                   initial={{ opacity: 0, x: 20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.5, delay: 0.1 }}
-                  className="relative rounded-xl lg:rounded-2xl shadow-lg p-4 lg:p-6 overflow-hidden cursor-pointer group col-span-2 sm:col-span-1"
+                  animate={{
+                    opacity: 1,
+                    x: 0,
+                    scale: [1, 1.04, 1, 1.06, 1, 1],
+                  }}
+                  transition={{
+                    opacity: { duration: 0.5, delay: 0.1 },
+                    x:       { duration: 0.5, delay: 0.1 },
+                    scale: {
+                      duration: 0.6,
+                      delay: 1,
+                      repeat: Infinity,
+                      repeatDelay: 2.5,
+                      ease: "easeInOut",
+                      times: [0, 0.2, 0.35, 0.55, 0.7, 1],
+                    },
+                  }}
+                  whileHover={{ rotate: 0, scale: 1.03 }}
+                  className="card-pulse relative rounded-xl lg:rounded-2xl shadow-lg p-4 lg:p-6 overflow-hidden cursor-pointer group col-span-2 sm:col-span-1"
                   style={{ background: 'linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #064e3b 100%)' }}
                 >
                   <div className="absolute -top-6 -right-6 w-32 h-32 rounded-full opacity-20 blur-2xl" style={{ background: 'radial-gradient(circle, #34d399, transparent)' }} />
@@ -490,11 +506,7 @@ export default function MuliaPortal() {
                   </p>
                   <Button className="w-full py-2 rounded-xl text-xs sm:text-sm font-semibold text-white transition-all group-hover:scale-105"
                     style={{ background: 'linear-gradient(90deg, #10b981, #059669)', boxShadow: '0 0 16px rgba(16,185,129,0.4)' }}>
-                    {/* <Link href="http://localhost:3001/" 
-                          target="_blank" 
-                          rel="noopener noreferrer"
-                      >Mulai Belajar →</Link> */}
-                    <Link href="https://mulia-web-ai.vercel.app" 
+                    <Link href="https://webai-opal.vercel.app/" 
                           target="_blank" 
                           rel="noopener noreferrer"
                       >Mulai Belajar →</Link>
