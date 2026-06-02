@@ -20,7 +20,7 @@ import Link from 'next/link';
 import { CanteenMenu } from "@/components/dashboard/sections/canteen-menu";
 
 export default function MuliaPortal() {
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
   const [activeCategory, setActiveCategory] = useState('all');
   const [activeView, setActiveView] = useState('home');
   const [chatOpen, setChatOpen] = useState(false);
